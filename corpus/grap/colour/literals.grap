@@ -1,0 +1,12 @@
+# Quoted colours: CSS names in any case, #rgb and #rrggbb, on lines, a frame side and arrows.
+frame ht 2 wid 3 left color "SteelBlue"
+coord x 0, 4 y 0, 5
+line from 0, 1 to 4, 1 color "red"
+line from 0, 2 to 4, 2 color "RebeccaPurple"
+line from 0, 3 to 4, 3 dashed color "#0a0"
+line from 0, 4 to 4, 4 color "#a1B2c3"
+arrow from 0.5, 0.3 to 3.5, 4.6 color "darkorange"
+"red" ljust at 0.1, 1.2
+"RebeccaPurple" ljust at 0.1, 2.2
+"#0a0" ljust at 0.1, 3.2
+"#a1B2c3" ljust at 0.1, 4.2

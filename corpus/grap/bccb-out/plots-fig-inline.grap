@@ -1,0 +1,8 @@
+frame ht 1.5 wid 2.5
+label bot "Step"
+label left "Level"
+draw solid
+next at 1, 2
+next at 2, 5
+next at 3, 4
+next at 4, 1

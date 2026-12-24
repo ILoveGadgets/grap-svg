@@ -1,0 +1,2 @@
+# The cell \x1b[31m read as a number by $1: only a number is accepted, anything else is refused at the field.
+copy thru { next at $1, 2 }

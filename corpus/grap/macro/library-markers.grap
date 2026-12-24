@@ -1,0 +1,53 @@
+# Every library marker, as the marker of its own line and as a plotted string
+frame ht 3 wid 4
+coord x 0, 10 y 0, 11
+draw solid bullet
+next at 2, 10
+next at 4, 10
+bullet at 6, 10
+"bullet" ljust at 7, 10
+draw solid delta
+next at 2, 9
+next at 4, 9
+delta at 6, 9
+"delta" ljust at 7, 9
+draw solid vtick
+next at 2, 8
+next at 4, 8
+vtick at 6, 8
+"vtick" ljust at 7, 8
+draw solid square
+next at 2, 7
+next at 4, 7
+square at 6, 7
+"square" ljust at 7, 7
+draw solid box
+next at 2, 6
+next at 4, 6
+box at 6, 6
+"box" ljust at 7, 6
+draw solid times
+next at 2, 5
+next at 4, 5
+times at 6, 5
+"times" ljust at 7, 5
+draw solid htick
+next at 2, 4
+next at 4, 4
+htick at 6, 4
+"htick" ljust at 7, 4
+draw solid plus
+next at 2, 3
+next at 4, 3
+plus at 6, 3
+"plus" ljust at 7, 3
+draw solid star
+next at 2, 2
+next at 4, 2
+star at 6, 2
+"star" ljust at 7, 2
+draw solid dot
+next at 2, 1
+next at 4, 1
+dot at 6, 1
+"dot" ljust at 7, 1

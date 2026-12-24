@@ -1,0 +1,16 @@
+# Two named coordinate systems, one on each vertical axis
+label left "Temperature (C)"
+label right "Rainfall (mm)"
+label bot "Month"
+pi = 3.14159265358979
+coord temp x 1, 12 y 0, 30
+coord rain x 1, 12 y 0, 200
+ticks left on temp
+ticks right on rain
+ticks bot on temp
+draw t solid
+draw r dashed
+for m = 1 to 12 do {
+  next t at temp m, 15 + 12 * sin((m - 4) * pi / 6)
+  next r at rain m, 100 + 80 * cos((m - 1) * pi / 6)
+}

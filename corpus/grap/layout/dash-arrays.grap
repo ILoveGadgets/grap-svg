@@ -1,0 +1,9 @@
+# Dash arrays of dashed and dotted as written, on a dashed frame and a dotted grid
+frame ht 1 wid 2 dashed
+draw a dashed
+draw b dotted
+next a at 0, 1
+next a at 1, 2
+next b at 0, 2
+next b at 1, 1
+grid left dotted

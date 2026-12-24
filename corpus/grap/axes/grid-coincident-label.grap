@@ -1,0 +1,6 @@
+# A grid label that coincides with a tick label is drawn once
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+grid left dotted at 0, 4, 10

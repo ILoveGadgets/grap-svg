@@ -1,0 +1,7 @@
+# The same program with srand(7): a different cloud
+srand(7)
+for i = 1 to 50 do {
+  x = rand() * 10
+  y = x + rand() * 4 - 2
+  next at x, y
+}

@@ -1,0 +1,6 @@
+# Numeric fills as pic shades them: 0 is white and 1 is black, one bar each.
+frame ht 2 wid 3
+coord x 0, 7 y 0, 6
+for i from 1 to 6 do {
+  bar up i ht i wid 0.8 fill (i - 1) / 5
+}

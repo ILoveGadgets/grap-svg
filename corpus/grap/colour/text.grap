@@ -1,0 +1,10 @@
+# Text in colour, quoted as Faber takes it: side labels, plotted strings and tick labels.
+frame ht 2 wid 3
+coord x 0, 10 y 0, 10
+label left "Height" color "navy"
+label bot "Time (s)" color "darkorange"
+ticks bot at 0 "start" color "firebrick", 5 "half", 10 "end" color "teal"
+ticks left from 0 to 10 by 5 "%g m" color "gray"
+"a red note" color "red" at 5, 7
+"a plain note" at 5, 5
+"two lines" color "teal" "of teal" color "teal" at 5, 3

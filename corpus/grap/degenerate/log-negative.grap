@@ -1,0 +1,5 @@
+# A negative value on a log axis, as a number line.
+coord log y
+1 5
+2 -3
+3 0

@@ -1,0 +1,7 @@
+# Stacked bars: the second series stands on the first by base.
+frame ht 2 wid 3
+coord x 0, 5 y 0, 10
+copy "stacked.d" thru {
+  bar up $1 ht $2 wid 0.6 fill 0.85
+  bar up $1 ht $3 base $2 wid 0.6 fill 0.55
+}

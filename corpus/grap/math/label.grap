@@ -1,0 +1,4 @@
+# A math label falls back to its source text in the math italic role
+draw solid
+for i = 0 to 10 do { next at i, i }
+label bot math "p_theta"

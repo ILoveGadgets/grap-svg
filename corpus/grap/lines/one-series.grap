@@ -1,0 +1,10 @@
+# One solid series from inline data, with axis labels
+label left "Height (m)"
+label bot "Time (s)"
+draw solid
+0 0
+1 4.9
+2 19.6
+3 44.1
+4 78.4
+5 122.5

@@ -1,0 +1,8 @@
+# the % operator: C's fmod, with the sign of the dividend
+frame ht 2 wid 3
+coord x 0, 10 y -3, 3
+draw solid
+for i from 0 to 10 do {
+  next at i, (i - 5) % 3
+}
+"(i-5) % 3" at 5, 2.5

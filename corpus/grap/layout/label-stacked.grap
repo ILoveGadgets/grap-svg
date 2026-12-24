@@ -1,0 +1,6 @@
+# Three labels stacked on one side
+draw solid
+for i = 0 to 10 do { next at i, i * i / 10 }
+label bot "one"
+label bot "two"
+label bot "three"

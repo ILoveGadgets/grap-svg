@@ -1,0 +1,8 @@
+# math labels typeset by eqn-svg: tick-free axes labels and a label at a point
+frame ht 2 wid 3
+coord x 0, 6.3 y -1.2, 1.2
+label left math "p_theta"
+label bot math "t" "(s)"
+draw solid
+for i = 0 to 63 do { next at i / 10, sin(i / 10) }
+plot math "omega_0" at 3.1, 0.2

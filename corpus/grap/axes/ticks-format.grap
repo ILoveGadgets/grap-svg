@@ -1,0 +1,7 @@
+# Tick format string "%.1f" on a regular interval
+coord x 0, 1 y 0, 1
+draw solid
+next at 0, 0
+next at 1, 1
+ticks left from 0 to 1 by 0.25 "%.1f"
+ticks bot from 0 to 1 by 0.5 "%.2f"

@@ -1,0 +1,10 @@
+# a circle centred outside the frame is dropped; one inside is drawn
+frame ht 2 wid 3
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+circle at 5, 5 radius 0.3
+circle at 12, 5 radius 0.3
+circle at 5, -2 radius 0.3
+circle at 10, 10 radius 0.1

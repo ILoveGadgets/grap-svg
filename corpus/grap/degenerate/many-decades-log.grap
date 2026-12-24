@@ -1,0 +1,4 @@
+# Nine decades on a log axis, every second decade labelled.
+coord log y
+1 1e-3
+2 1e6

@@ -1,0 +1,6 @@
+# Ticks with no side: a list goes on the bottom
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+ticks at 2, 4, 6

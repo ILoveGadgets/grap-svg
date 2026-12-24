@@ -1,0 +1,7 @@
+# Dashed and dotted lines with explicit spacings in inches
+draw wide dashed 0.1
+draw fine dotted 0.02
+for i = 0 to 10 do {
+  next wide at i, i
+  next fine at i, 10 - i
+}

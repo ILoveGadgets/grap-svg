@@ -1,0 +1,8 @@
+# A colour column of valid literals: each step of the line, and each label, takes its row's colour.
+frame ht 2 wid 3
+coord x 0, 5 y 0, 6
+draw solid
+copy "from-data.d" thru {
+  next at $1, $2 color "$3" thickness 2
+  "$3" color "$3" above at $1, $2
+}

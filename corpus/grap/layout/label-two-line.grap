@@ -1,0 +1,4 @@
+# A two-line label: two strings stacked
+draw solid
+for i = 0 to 10 do { next at i, i * i / 10 }
+label bot "first line" "second line"

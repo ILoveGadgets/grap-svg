@@ -1,0 +1,2 @@
+# The cell p50 read as a line name by $1: only a plain name that is no keyword is accepted.
+copy thru { next $1 at 1, 2 }

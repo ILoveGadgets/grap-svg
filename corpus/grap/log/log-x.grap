@@ -1,0 +1,9 @@
+# A logarithmic x axis; y is linear
+coord log x
+label bot "Frequency (Hz)"
+draw solid
+1 0.2
+10 0.9
+100 2.1
+1000 3.8
+10000 6

@@ -1,0 +1,8 @@
+# below text at the bottom edge moves clear of the tick labels; above text at the top
+frame ht 2 wid 3
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+"a few words below" below at 5, 0
+"a few words above" above at 5, 10

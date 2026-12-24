@@ -1,0 +1,9 @@
+# Explicit ticks on each of the four sides
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+ticks left at 0, 5, 10
+ticks bot at 0, 5, 10
+ticks right at 0, 5, 10
+ticks top at 0, 5, 10

@@ -1,0 +1,6 @@
+# Horizontal bars: right takes the offset on y and the height along x.
+frame ht 2 wid 3
+coord x 0, 10 y 0, 6
+label bot "units"
+label left "week"
+copy "sales.d" thru { bar right $1 ht $2 wid 0.6 fill 0.8 }

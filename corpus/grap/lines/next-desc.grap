@@ -1,0 +1,7 @@
+# next with a line description changes the style of one segment onward
+draw s solid
+next s at 0, 0
+next s at 1, 1
+next s at 2, 0 dashed
+next s at 3, 1 dotted
+next s at 4, 0 solid

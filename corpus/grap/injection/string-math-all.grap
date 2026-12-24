@@ -1,0 +1,3 @@
+# Every cell inside a string and inside a math label: always the cell's text, never a statement.
+copy thru { plot "v=$1" at 1, 1 }
+copy thru { plot math "$1" at 2, 2 }

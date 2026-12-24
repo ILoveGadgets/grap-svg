@@ -1,0 +1,7 @@
+# 50 random points from srand(42): compare the frame and the markers only
+srand(42)
+for i = 1 to 50 do {
+  x = rand() * 10
+  y = x + rand() * 4 - 2
+  next at x, y
+}

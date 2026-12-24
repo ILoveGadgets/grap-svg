@@ -1,0 +1,5 @@
+# Label sizes: size +2 and size -2
+draw solid
+for i = 0 to 10 do { next at i, i * i / 10 }
+label bot "bigger" size +2
+label left "smaller" size -2

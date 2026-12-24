@@ -1,0 +1,11 @@
+# A logarithmic y axis; x is linear
+coord log y
+label left "Growth"
+draw solid
+0 1
+1 3
+2 9
+3 27
+4 81
+5 243
+6 729

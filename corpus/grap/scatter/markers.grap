@@ -1,0 +1,12 @@
+# Plotted strings as markers: a bullet, an x, a plus and the default bullet
+coord x 0, 5 y 0, 5
+draw a invis "x"
+draw b invis "+"
+draw c invis "o"
+for i = 1 to 4 do {
+  next a at i, 1
+  next b at i, 2
+  next c at i, 3
+  next at i, 4
+}
+"bullet" ljust at 0.2, 4

@@ -1,0 +1,5 @@
+# Ticks on all four sides, pointing out on the right and top
+draw solid
+for i = 0 to 10 do { next at i, i * i / 10 }
+ticks right out
+ticks top out

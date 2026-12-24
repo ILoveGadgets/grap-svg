@@ -1,0 +1,5 @@
+# A line of one number is a y, at x = 0, 1, 2 ... in the order of the number lines
+label left "Time (s)"
+label bot "Attempt"
+draw solid
+copy "column.d"

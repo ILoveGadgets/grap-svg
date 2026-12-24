@@ -1,0 +1,5 @@
+# An invisible line leaves only its markers, here a plotted string
+draw pts invis "+"
+for i = 1 to 9 do {
+  next pts at i, i * i
+}

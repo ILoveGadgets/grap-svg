@@ -1,0 +1,7 @@
+# define with $1 and $2, called with arguments
+define pt { next at $1, $2 }
+draw solid
+pt(1, 2)
+pt(2, 4)
+pt(3, 3)
+pt(4, 6)

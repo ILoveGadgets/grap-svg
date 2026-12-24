@@ -1,0 +1,22 @@
+}
+{
+frame invis
+copy
+define
+sh
+print 1
+1; 2
+1 } frame invis {
+""""
+"\"""
+$1
+$$
+"a
+b"
+""
+[31m
+#
+1e999
+−3
+.5
+p50

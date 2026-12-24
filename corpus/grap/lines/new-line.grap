@@ -1,0 +1,9 @@
+# new starts a second unnamed line, so the two runs are not joined
+draw solid
+1 1
+2 3
+3 2
+new dashed
+1 4
+2 6
+3 5

@@ -1,0 +1,11 @@
+# draw with a quoted colour and no style word, then a bare draw of a second line, each followed by next points.
+frame ht 2 wid 3
+coord x 0, 4 y 0, 4
+draw a color "red"
+next a at 0, 1
+next a at 2, 3
+next a at 4, 2
+draw b
+next b at 0, 3
+next b at 2, 1
+next b at 4, 0.5

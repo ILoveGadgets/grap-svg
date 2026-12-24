@@ -1,0 +1,7 @@
+frame ht 2 wid 2
+coord x -0.6, 0.6 y -0.6, 0.6
+label bot math "theta"
+label left math "p_theta"
+draw solid
+copy thru { next at $2, $3 }
+plot math "H = const" at 0, 0

@@ -1,0 +1,6 @@
+# A bar chart read from a data file with copy thru: vertical bars of width 0.6.
+frame ht 2 wid 3
+coord x 0, 6 y 0, 10
+label left "units"
+label bot "week"
+copy "sales.d" thru { bar up $1 ht $2 wid 0.6 fill 0.8 }

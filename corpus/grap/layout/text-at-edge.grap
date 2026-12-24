@@ -1,0 +1,7 @@
+# above and below text at the frame's edge
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+"top edge" above at 5, 10
+"bottom edge" below at 5, 0

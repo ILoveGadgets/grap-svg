@@ -1,0 +1,7 @@
+# Explicit tick list with labels
+coord x 0, 4 y 0, 10
+draw solid
+next at 1, 3
+next at 2, 6
+next at 3, 5
+ticks bot at 1 "Jan", 2 "Feb", 3 "Mar"

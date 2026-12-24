@@ -1,0 +1,7 @@
+# A macro that defines another macro, which is then called
+define mk { define sq { next at 3, 9 } }
+draw solid
+next at 1, 1
+mk
+sq
+next at 5, 25

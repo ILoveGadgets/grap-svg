@@ -1,0 +1,10 @@
+frame ht 2 wid 3
+label left "Latency (us)"
+label bot "Message size (bytes)"
+coord log x
+draw p50 solid
+draw p99 dashed
+copy thru {
+  next p50 at $1, $2
+  next p99 at $1, $3
+}

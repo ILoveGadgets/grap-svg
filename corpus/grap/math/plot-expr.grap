@@ -1,0 +1,6 @@
+# plot math "x^2" at a point
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+plot math "x^2" at 5, 5

@@ -1,0 +1,9 @@
+# Plotted text with ljust, rjust, above and below
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+"ljust" ljust at 5, 5
+"rjust" rjust at 5, 5
+"above" above at 2, 8
+"below" below at 2, 8

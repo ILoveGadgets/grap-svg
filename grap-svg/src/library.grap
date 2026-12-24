@@ -1,0 +1,16 @@
+# The standard macro library of grap-svg, written out in Unicode.
+#
+# The names follow those of Faber's grap, so that a program written for it finds the
+# same markers here; the definitions are our own. Each macro is a plotted string at an
+# absolute size: `draw solid delta` marks a line with it, and `delta at 1, 2` plots it.
+# A define of the same name in the user's program replaces it.
+define bullet { "•" size 9 }
+define delta { "Δ" size 8 }
+define vtick { "|" size 8 }
+define square { "□" size 8 }
+define box { "■" size 8 }
+define times { "×" size 8 }
+define htick { "—" size 8 }
+define plus { "+" size 8 }
+define star { "∗" size 8 }
+define dot { "·" size 8 }

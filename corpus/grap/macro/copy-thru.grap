@@ -1,0 +1,9 @@
+# A macro used as a copy thru template
+define pt { next at $1, $2 }
+draw solid
+copy until "END" thru pt
+1 2
+2 5
+3 4
+4 8
+END

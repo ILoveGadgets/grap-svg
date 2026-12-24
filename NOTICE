@@ -1,0 +1,15 @@
+grap-svg
+Copyright 2026 Mark Botfield
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+grap is the language of Jon L. Bentley and Brian W. Kernighan, "GRAP: A Language
+for Typesetting Graphs" (Computing Science Technical Report 114, AT&T Bell
+Laboratories). This is a new implementation, written from public descriptions
+of the language. It contains no code from Bell Labs' grap or from Ted Faber's
+grap, and none of the report's examples: every program and all data in
+corpus/grap/ are our own. Faber's program and its manual page were used only to
+compare behaviour.
+
+grap-svg depends on figure-base and eqn-svg, from the eqn-svg repository. See
+that repository's NOTICE for the third-party material they carry.

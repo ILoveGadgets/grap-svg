@@ -1,0 +1,12 @@
+# A second system with its own explicit range beside an automatic one
+coord a
+coord b x 0, 100 y -1, 1
+ticks left on a
+ticks right on b
+ticks bot on a
+draw la solid
+draw lb dotted
+for i = 0 to 10 do {
+  next la at a i, i * i
+  next lb at b i * 10, sin(i)
+}

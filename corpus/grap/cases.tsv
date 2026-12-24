@@ -1,0 +1,159 @@
+# id	file	args	expect	oracle	covers
+basic-line	basic/line.grap	-	ok	faber	line,label
+basic-bad-data	basic/bad-data.grap	-	error:grap.data-not-number	faber	diagnostic
+lines-one-series	lines/one-series.grap	-	ok	faber	line,label
+lines-three-styles	lines/three-styles.grap	-	ok	faber	multi-series,line-style
+lines-spacings	lines/spacings.grap	-	ok	faber	line-style
+lines-invis-markers	lines/invis-markers.grap	-	ok	faber	line-style,scatter
+lines-new-line	lines/new-line.grap	-	ok	faber	line,line-style
+lines-next-desc	lines/next-desc.grap	-	ok	faber	line-style
+lines-sine-loop	lines/sine-loop.grap	-	ok	faber	line,label,coord
+lines-clipped-points	lines/clipped-points.grap	-	ok	faber	line,coord
+lines-one-number	lines/one-number.grap	-	ok	faber	line,label
+scatter-markers	scatter/markers.grap	-	ok	faber	scatter
+scatter-bullets	scatter/bullets.grap	-	ok	faber	scatter
+scatter-rand-42	scatter/rand-42.grap	-	ok	faber	scatter,rand
+scatter-rand-7	scatter/rand-7.grap	-	ok	faber	scatter,rand
+scatter-points200	scatter/points200.grap	-	ok	faber	scatter,label
+log-log-x	log/log-x.grap	-	ok	faber	log,label
+log-log-y	log/log-y.grap	-	ok	faber	log,label
+log-loglog	log/loglog.grap	-	ok	faber	loglog,multi-series,line-style
+log-narrow-decade	log/narrow-decade.grap	-	ok	faber	log
+log-explicit-range	log/explicit-range.grap	-	ok	faber	log,coord
+coord-two-systems	coord/two-systems.grap	-	ok	faber	coord,multi-series,label
+coord-own-range	coord/own-range.grap	-	ok	faber	coord,multi-series
+coord-at-name	coord/at-name.grap	-	ok	faber	coord
+axes-ticks-in-out	axes/ticks-in-out.grap	-	ok	faber	ticks
+axes-ticks-off	axes/ticks-off.grap	-	ok	faber	ticks
+axes-ticks-from-by	axes/ticks-from-by.grap	-	ok	faber	ticks
+axes-ticks-log-by	axes/ticks-log-by.grap	-	ok	faber	ticks,log
+axes-ticks-labelled-list	axes/ticks-labelled-list.grap	-	ok	faber	ticks
+axes-ticks-format	axes/ticks-format.grap	-	ok	faber	ticks
+axes-ticks-empty-label	axes/ticks-empty-label.grap	-	ok	faber	ticks
+axes-ticks-shift	axes/ticks-shift.grap	-	ok	faber	ticks
+axes-ticks-no-side	axes/ticks-no-side.grap	-	ok	none:faber-syntax	ticks
+axes-ticks-sides	axes/ticks-sides.grap	-	ok	faber	ticks
+axes-ticks-in-all-sides	axes/ticks-in-all-sides.grap	-	ok	none:faber-syntax	ticks
+axes-ticks-negative-zero	axes/ticks-negative-zero.grap	-	ok	faber	ticks
+axes-grid-styles	axes/grid-styles.grap	-	ok	faber	grid
+axes-grid-labels	axes/grid-labels.grap	-	ok	faber	grid
+axes-grid-from-to-by	axes/grid-from-to-by.grap	-	ok	faber	grid
+axes-grid-coincident-label	axes/grid-coincident-label.grap	-	ok	faber	grid,ticks
+axes-grid-ticks-off	axes/grid-ticks-off.grap	-	ok	none:faber-syntax	grid
+layout-label-sides	layout/label-sides.grap	-	ok	faber	label
+layout-label-two-line	layout/label-two-line.grap	-	ok	faber	label
+layout-label-shift	layout/label-shift.grap	-	ok	faber	label
+layout-plot-text-justify	layout/plot-text-justify.grap	-	ok	faber	label
+layout-label-size	layout/label-size.grap	-	ok	faber	label
+layout-label-stacked	layout/label-stacked.grap	-	ok	faber	label
+layout-label-long	layout/label-long.grap	-	ok	faber	label,layout-path
+layout-margin-bare-frame	layout/margin-bare-frame.grap	-	ok	faber	layout-path
+layout-text-at-edge	layout/text-at-edge.grap	-	ok	faber	layout-path,label
+layout-invis-side	layout/invis-side.grap	-	ok	faber	layout-path
+layout-in-tick-label-gap	layout/in-tick-label-gap.grap	-	ok	faber	layout-path,ticks
+layout-dash-arrays	layout/dash-arrays.grap	-	ok	faber	layout-path,line-style
+macro-args	macro/args.grap	-	ok	faber	macro
+macro-copy-thru	macro/copy-thru.grap	-	ok	faber	macro
+macro-defines-macro	macro/defines-macro.grap	-	ok	faber	macro
+macro-nested-args	macro/nested-args.grap	-	ok	faber	macro
+macro-if-else	macro/if-else.grap	-	ok	faber	macro
+macro-sprintf-labels	macro/sprintf-labels.grap	-	ok	faber	macro,label
+macro-recursive	macro/recursive.grap	-	error:limit.depth	none:faber-limit	macro,diagnostic
+math-label	math/label.grap	-	ok	none:extension	math-fallback,label
+math-plotted	math/plotted.grap	-	ok	none:extension	math-fallback
+math-plot-expr	math/plot-expr.grap	-	ok	none:extension	math-fallback
+math-typeset-labels	math/typeset-labels.grap	-	ok	none:extension	math-typeset,label
+math-typeset-defs	math/typeset-defs.grap	--defs math/mech.defs	ok	none:extension	math-typeset,label
+math-typeset-error	math/typeset-error.grap	-	error:eqn.unclosed-group	none:extension	math-typeset,diagnostic
+axes-ticks-four-sides-at	axes/ticks-four-sides-at.grap	-	ok	faber	ticks
+bccb-out-latency-fig-latency	bccb-out/latency-fig-latency.grap	--csv -d bccb-out/latency-fig-latency.csv	ok	none:csv	bccb
+bccb-out-plots-fig-inline	bccb-out/plots-fig-inline.grap	-	ok	none:csv	bccb
+bccb-out-plots-fig-readings	bccb-out/plots-fig-readings.grap	--csv -d bccb-out/plots-fig-readings.csv	ok	none:csv	bccb
+bccb-out-plots-fig-cloud	bccb-out/plots-fig-cloud.grap	--csv -d bccb-out/plots-fig-cloud.csv	ok	none:csv	bccb
+bccb-out-mechanics-fig-orbit	bccb-out/mechanics-fig-orbit.grap	--csv -d bccb-out/mechanics-fig-orbit.csv	ok	none:extension	bccb,math-typeset
+degenerate-all-equal	degenerate/all-equal.grap	-	ok	faber	degenerate
+degenerate-all-equal-x	degenerate/all-equal-x.grap	-	ok	faber	degenerate
+degenerate-all-equal-both	degenerate/all-equal-both.grap	-	ok	faber	degenerate
+degenerate-single-point	degenerate/single-point.grap	-	ok	faber	degenerate
+degenerate-all-zero	degenerate/all-zero.grap	-	ok	faber	degenerate
+degenerate-many-decades-linear	degenerate/many-decades-linear.grap	-	ok	faber	degenerate
+degenerate-all-equal-log	degenerate/all-equal-log.grap	-	ok	faber	degenerate,log
+degenerate-many-decades-log	degenerate/many-decades-log.grap	-	ok	faber	degenerate,log
+degenerate-log-zero	degenerate/log-zero.grap	-	error:grap.log-nonpositive	none:faber-limit	degenerate,log,diagnostic
+degenerate-log-negative	degenerate/log-negative.grap	-	error:grap.log-nonpositive	faber	degenerate,log,diagnostic
+degenerate-log-zero-x	degenerate/log-zero-x.grap	-	error:grap.log-nonpositive	none:faber-limit	degenerate,log,diagnostic
+degenerate-log-zero-copy	degenerate/log-zero-copy.grap	-	error:grap.log-nonpositive	faber	degenerate,log,diagnostic
+degenerate-log-zero-copy-thru	degenerate/log-zero-copy-thru.grap	-	error:grap.log-nonpositive	faber	degenerate,log,diagnostic
+degenerate-log-zero-default	degenerate/log-zero-default.grap	-d degenerate/log-zero.d	error:grap.log-nonpositive	none:default-data	degenerate,log,diagnostic
+degenerate-empty-copy	degenerate/empty-copy.grap	-	ok	none:faber-empty	degenerate
+degenerate-empty-copy-plain	degenerate/empty-copy-plain.grap	-	ok	none:faber-empty	degenerate
+degenerate-empty-default	degenerate/empty-default.grap	-d degenerate/empty.d	ok	none:default-data	degenerate
+injection-number-brace-close	injection/number-brace-close.grap	--csv -d injection/cell-brace-close.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-brace-open	injection/number-brace-open.grap	--csv -d injection/cell-brace-open.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-frame-invis	injection/number-frame-invis.grap	--csv -d injection/cell-frame-invis.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-copy	injection/number-copy.grap	--csv -d injection/cell-copy.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-define	injection/number-define.grap	--csv -d injection/cell-define.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-sh	injection/number-sh.grap	--csv -d injection/cell-sh.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-print	injection/number-print.grap	--csv -d injection/cell-print.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-semicolon	injection/number-semicolon.grap	--csv -d injection/cell-semicolon.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-brace-frame	injection/number-brace-frame.grap	--csv -d injection/cell-brace-frame.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-quote	injection/number-quote.grap	--csv -d injection/cell-quote.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-backslash-quote	injection/number-backslash-quote.grap	--csv -d injection/cell-backslash-quote.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-dollar-1	injection/number-dollar-1.grap	--csv -d injection/cell-dollar-1.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-dollar-dollar	injection/number-dollar-dollar.grap	--csv -d injection/cell-dollar-dollar.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-newline	injection/number-newline.grap	--csv -d injection/cell-newline.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-cr	injection/number-cr.grap	--csv -d injection/cell-cr.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-escape	injection/number-escape.grap	--csv -d injection/cell-escape.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-hash	injection/number-hash.grap	--csv -d injection/cell-hash.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-huge	injection/number-huge.grap	--csv -d injection/cell-huge.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-number-minus	injection/number-minus.grap	--csv -d injection/cell-minus.csv	ok	none:csv	injection
+injection-number-dot5	injection/number-dot5.grap	--csv -d injection/cell-dot5.csv	ok	none:csv	injection
+injection-number-p50	injection/number-p50.grap	--csv -d injection/cell-p50.csv	error:grap.data-not-number	none:csv	injection,diagnostic
+injection-name-brace-close	injection/name-brace-close.grap	--csv -d injection/cell-brace-close.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-brace-open	injection/name-brace-open.grap	--csv -d injection/cell-brace-open.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-frame-invis	injection/name-frame-invis.grap	--csv -d injection/cell-frame-invis.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-copy	injection/name-copy.grap	--csv -d injection/cell-copy.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-define	injection/name-define.grap	--csv -d injection/cell-define.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-sh	injection/name-sh.grap	--csv -d injection/cell-sh.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-print	injection/name-print.grap	--csv -d injection/cell-print.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-semicolon	injection/name-semicolon.grap	--csv -d injection/cell-semicolon.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-brace-frame	injection/name-brace-frame.grap	--csv -d injection/cell-brace-frame.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-quote	injection/name-quote.grap	--csv -d injection/cell-quote.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-backslash-quote	injection/name-backslash-quote.grap	--csv -d injection/cell-backslash-quote.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-dollar-1	injection/name-dollar-1.grap	--csv -d injection/cell-dollar-1.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-dollar-dollar	injection/name-dollar-dollar.grap	--csv -d injection/cell-dollar-dollar.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-newline	injection/name-newline.grap	--csv -d injection/cell-newline.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-cr	injection/name-cr.grap	--csv -d injection/cell-cr.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-escape	injection/name-escape.grap	--csv -d injection/cell-escape.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-hash	injection/name-hash.grap	--csv -d injection/cell-hash.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-huge	injection/name-huge.grap	--csv -d injection/cell-huge.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-minus	injection/name-minus.grap	--csv -d injection/cell-minus.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-dot5	injection/name-dot5.grap	--csv -d injection/cell-dot5.csv	error:grap.syntax	none:csv	injection,diagnostic
+injection-name-p50	injection/name-p50.grap	--csv -d injection/cell-p50.csv	ok	none:csv	injection
+injection-string-math-all	injection/string-math-all.grap	--csv -d injection/all-cells.csv	ok	none:csv	injection,label,math-fallback
+injection-name-line	injection/name-line.grap	--csv -d injection/line-points.csv	ok	none:csv	injection,line,line-style,multi-series
+b4-percent	b4/percent.grap	-	ok	faber	line,label
+b4-through	b4/through.grap	-	ok	faber	line
+b4-circle-outside	b4/circle-outside.grap	-	ok	faber	line,layout-path,circle
+layout-text-below-ticks	layout/text-below-ticks.grap	-	ok	faber	layout-path,label
+colour-roles	colour/roles.grap	-	ok	none:extension	colour,multi-series,line-style,label
+colour-literals	colour/literals.grap	-	ok	faber	colour,line,label
+colour-text	colour/text.grap	-	ok	faber	colour,label,ticks
+colour-fill-circle	colour/fill-circle.grap	-	ok	none:extension	colour,circle
+colour-fill-shade	colour/fill-shade.grap	-	ok	faber	colour
+colour-thickness	colour/thickness.grap	-	ok	faber	colour,line-style
+colour-from-data	colour/from-data.grap	-	ok	faber	colour,line,label
+injection-colour-semicolon	injection/colour-semicolon.grap	--csv -d injection/cell-colour-semicolon.csv	error:grap.bad-colour	none:csv	injection,diagnostic,colour
+lines-draw-colour	lines/draw-colour.grap	-	ok	faber	line,multi-series,colour
+bar-minimal	bar/minimal.grap	-	ok	faber	bar
+bar-vertical	bar/vertical.grap	-	ok	faber	bar,label
+bar-horizontal	bar/horizontal.grap	-	ok	faber	bar,label
+bar-grouped	bar/grouped.grap	-	ok	none:extension	bar,colour
+bar-stacked	bar/stacked.grap	-	ok	faber	bar
+bar-box-highlight	bar/box-highlight.grap	-	ok	faber	bar,line
+bar-shaded	bar/shaded.grap	-	ok	faber	bar
+bar-auto-range	bar/auto-range.grap	-	ok	faber	bar
+bar-clipped	bar/clipped.grap	-	ok	faber	bar
+macro-library-markers	macro/library-markers.grap	-	ok	faber	macro
+macro-library-override	macro/library-override.grap	-	ok	faber	macro
+circle-rad	circle/rad.grap	-	ok	faber	circle,layout-path

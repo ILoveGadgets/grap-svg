@@ -1,0 +1,6 @@
+# math plotted at a point shows its source text
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+math "omega_0" at 5, 5

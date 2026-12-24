@@ -1,0 +1,12 @@
+# Points plotted with at name x, y in both systems, plus strings
+coord u x 0, 10 y 0, 10
+coord v x 0, 10 y 0, 100
+ticks left on u
+ticks right on v
+ticks bot on u
+"u" at u 2, 8
+"v" at v 2, 40
+"u1" at u 7, 3
+"v1" at v 7, 70
+circle at u 5, 5
+circle at v 5, 50

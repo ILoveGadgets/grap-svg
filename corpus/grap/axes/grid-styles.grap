@@ -1,0 +1,5 @@
+# A dotted grid on the left axis and a dashed grid on the bottom axis
+draw solid
+for i = 0 to 10 do { next at i, i * i / 10 }
+grid left dotted
+grid bot dashed

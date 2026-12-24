@@ -1,0 +1,4 @@
+# A cell p50 names a line: the rows draw two named lines, p50 solid and p99 dashed.
+draw p50 solid
+draw p99 dashed
+copy thru { next $1 at $2, $3 }

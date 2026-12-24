@@ -1,0 +1,7 @@
+# a math label eqn-svg refuses is located in the grap source
+frame ht 2 wid 3
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+label left math "a { b"

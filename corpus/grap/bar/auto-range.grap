@@ -1,0 +1,3 @@
+# No coord: the automatic range takes in both corners of each bar, the base 0 included.
+frame ht 2 wid 3
+copy "sales.d" thru { bar up $1 ht $2 wid 0.6 }

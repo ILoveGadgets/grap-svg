@@ -1,0 +1,12 @@
+/target/
+**/*.rs.bk
+__pycache__/
+
+# Fuzz seeds and findings stay untracked; fuzz/target is the fuzz crate's own build.
+/fuzz/corpus/
+/fuzz/artifacts/
+/fuzz/coverage/
+/fuzz/target/
+
+# Local cargo settings, such as a [patch] onto a checkout of eqn-svg.
+/.cargo/

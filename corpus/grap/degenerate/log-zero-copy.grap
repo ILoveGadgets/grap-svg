@@ -1,0 +1,3 @@
+# A zero in copied data on a log axis: refused at the data row and field.
+coord log y
+copy "log-zero.d"

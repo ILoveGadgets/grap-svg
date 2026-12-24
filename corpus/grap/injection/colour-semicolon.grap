@@ -1,0 +1,2 @@
+# A colour cell that tries to add a style declaration: it is not a colour, so it is refused at its field and nothing is drawn.
+copy thru { next at $1, $2 color "$3" }

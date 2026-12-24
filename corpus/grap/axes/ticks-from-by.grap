@@ -1,0 +1,4 @@
+# Ticks at regular intervals: from 0 to 10 by 2
+draw solid
+for i = 0 to 10 do { next at i, i * i / 10 }
+ticks bot from 0 to 10 by 2

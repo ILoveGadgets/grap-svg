@@ -1,0 +1,2 @@
+# An empty data file: a warning and a frame of no data, 0..1.
+copy "empty.d" thru { next at $1, $2 }

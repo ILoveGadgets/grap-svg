@@ -1,0 +1,4 @@
+# The smallest bar: one bar, 1 wide and from 0, at 3 and 2 high.
+frame ht 1.5 wid 2
+coord x 0, 6 y 0, 3
+bar up 3 ht 2

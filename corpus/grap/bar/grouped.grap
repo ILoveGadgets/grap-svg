@@ -1,0 +1,8 @@
+# Two series side by side: each bar is 0.35 wide, one a little left and one a little right of the group.
+frame ht 2 wid 3
+coord x 0, 5 y 0, 10
+label left "units"
+copy "grouped.d" thru {
+  bar up $1 - 0.2 ht $2 wid 0.35 fill series1
+  bar up $1 + 0.2 ht $3 wid 0.35 fill series2
+}

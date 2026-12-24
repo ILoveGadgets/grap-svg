@@ -1,0 +1,7 @@
+# Grid lines at given places with their own labels, replacing the left ticks
+coord x 0, 10 y 0, 100
+draw solid
+next at 0, 0
+next at 10, 100
+ticks left off
+grid left dotted at 25 "low", 50 "mid", 75 "high"

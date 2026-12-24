@@ -1,0 +1,12 @@
+# Filled circles: a role word, literals (fill and fillcolor) and numeric shades; roles and quoted fills are grap-svg extensions.
+frame ht 2 wid 3
+coord x 0, 6 y 0, 3
+circle at 1, 2 radius 0.2 fill series1
+circle at 2, 2 radius 0.2 fill "gold" color "darkgoldenrod"
+circle at 3, 2 radius 0.2 fillcolor "#c33"
+circle at 4, 2 radius 0.2 invis fill muted
+circle at 1, 1 radius 0.2 fill 0
+circle at 2, 1 radius 0.2 fill 0.25
+circle at 3, 1 radius 0.2 fill 0.5
+circle at 4, 1 radius 0.2 fill 0.75
+circle at 5, 1 radius 0.2 fill 1

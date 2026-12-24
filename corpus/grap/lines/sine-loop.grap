@@ -1,0 +1,9 @@
+# A for loop draws sin over two periods, using pi
+label left "sin(x)"
+label bot "x (radians)"
+pi = 3.14159265358979
+coord x 0, 4 * pi y -1.2, 1.2
+draw solid
+for x = 0 to 4 * pi by pi / 16 do {
+  next at x, sin(x)
+}

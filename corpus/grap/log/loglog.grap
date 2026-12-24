@@ -1,0 +1,10 @@
+# Both axes logarithmic over 1e-3 to 1e6
+coord x 1e-3, 1e6 y 1e-3, 1e6 log log
+draw solid
+for e = -3 to 6 do {
+  next at 10^e, 10^e
+}
+draw sq dashed
+for e = -1 to 3 do {
+  next sq at 10^e, 10^(2 * e)
+}

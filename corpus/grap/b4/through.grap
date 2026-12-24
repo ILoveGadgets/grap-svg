@@ -1,0 +1,11 @@
+# through, a synonym of thru
+frame ht 2 wid 3
+coord x 0, 4 y 0, 20
+draw solid
+copy until "END" through { next at $1, $2 }
+0 1
+1 4
+2 9
+3 16
+4 20
+END

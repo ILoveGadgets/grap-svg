@@ -1,0 +1,4 @@
+# A generated 200-point cloud read from a data file
+label left "y"
+label bot "x"
+copy "points200.d"

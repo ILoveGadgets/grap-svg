@@ -1,0 +1,5 @@
+# A macro that expands itself without end hits the depth limit
+define loop { loop }
+draw solid
+next at 1, 1
+loop

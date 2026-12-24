@@ -1,0 +1,5 @@
+frame ht 1.5 wid 2.5
+label bot "Step"
+label left "Value"
+draw solid
+copy thru { next at $1, $2 }

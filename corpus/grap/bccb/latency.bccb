@@ -1,0 +1,33 @@
+{:document :title "Message latency trial":}
+{:section :level 1 :title "Latency against message size":}
+
+{; All numbers here are invented for the grap corpus. ;}
+The broker was measured with messages from 64 bytes to 4096 bytes.
+
+{:table :ident tab-latency :columns 3 :caption "Measured latency in microseconds"
+[head]
+size,p50,p99
+[body]
+64,12.1,30.4
+128,13.0,31.9
+256,14.8,36.2
+512,17.9,44.7
+1024,24.3,63.5
+2048,38.6,102.8
+4096,67.2,181.3
+:}
+
+{:pic :lang grap :data tab-latency :ident fig-latency :caption "Latency against message size" :alt "Two rising lines on a logarithmic size axis; the 99th percentile line, dashed, lies above the median line and the gap widens."
+frame ht 2 wid 3
+label left "Latency (us)"
+label bot "Message size (bytes)"
+coord log x
+draw p50 solid
+draw p99 dashed
+copy thru {
+  next p50 at $1, $2
+  next p99 at $1, $3
+}
+:}
+
+Figure {:ref :ident fig-latency:} shows that the median grows slowly while the 99th percentile pulls away from it above 1024 bytes.

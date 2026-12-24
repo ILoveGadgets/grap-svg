@@ -1,0 +1,8 @@
+# A user define replaces the library's macro of the same name; the others stay
+define delta { "D" size 12 }
+frame ht 2 wid 3
+coord x 0, 10 y 0, 10
+draw solid delta
+next at 2, 3
+next at 5, 6
+box at 8, 8

@@ -1,0 +1,5 @@
+# A log axis with ticks by *10
+coord log x
+draw solid
+for i = 0 to 5 do { next at 10 ^ i, i * 3 }
+ticks bot from 1 to 100000 by *10

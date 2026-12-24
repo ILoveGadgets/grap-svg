@@ -1,0 +1,2 @@
+define energy(m) { m v^2 / 2 }
+define rate { omega_0 }

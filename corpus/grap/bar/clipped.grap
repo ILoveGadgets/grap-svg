@@ -1,0 +1,7 @@
+# A bar that leaves the frame: it is cut at the edge or not, and one wholly outside is dropped.
+frame ht 2 wid 3
+coord x 0, 6 y 0, 6
+bar up 2 ht 4 wid 1
+bar up 4 ht 9 wid 1
+bar 5, 1, 8, 3
+bar 7, 4, 9, 5

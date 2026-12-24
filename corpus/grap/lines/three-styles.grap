@@ -1,0 +1,11 @@
+# Three named series drawn solid, dashed and dotted
+label left "Level"
+label bot "Step"
+draw a solid
+draw b dashed
+draw c dotted
+for i = 0 to 8 do {
+  next a at i, i
+  next b at i, 2 * i + 1
+  next c at i, 0.5 * i + 3
+}

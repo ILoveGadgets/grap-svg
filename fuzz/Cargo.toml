@@ -1,0 +1,64 @@
+[package]
+name = "grap-fuzz"
+version = "0.0.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "cargo-fuzz targets for grap-svg, one per public entry point"
+publish = false
+
+# Outside the repository's workspace: its own, with no other members.
+[workspace]
+members = []
+
+[package.metadata]
+cargo-fuzz = true
+
+[lib]
+name = "grap_fuzz"
+path = "src/lib.rs"
+
+[dependencies]
+libfuzzer-sys = "0.4.13"
+arbitrary = "1.4"
+# Without the `math` feature: the library only, which has no eqn-svg in it.
+grap-svg = { path = "../grap-svg", default-features = false }
+# From the eqn-svg repository, as grap-svg takes it. Cargo.lock pins the commit.
+figure-base = { git = "https://github.com/ILoveGadgets/eqn-svg" }
+
+[profile.release]
+debug = 1
+
+[[bin]]
+name = "grap_pipeline"
+path = "fuzz_targets/grap_pipeline.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "grap_limits"
+path = "fuzz_targets/grap_limits.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "grap_highlight"
+path = "fuzz_targets/grap_highlight.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "grap_colour"
+path = "fuzz_targets/grap_colour.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "grap_hook"
+path = "fuzz_targets/grap_hook.rs"
+test = false
+doc = false
+bench = false

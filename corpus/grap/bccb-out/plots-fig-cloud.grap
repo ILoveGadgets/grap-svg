@@ -1,0 +1,5 @@
+frame ht 2 wid 3
+label bot "x"
+label left "y"
+draw dot
+copy thru { next at $1, $2 }

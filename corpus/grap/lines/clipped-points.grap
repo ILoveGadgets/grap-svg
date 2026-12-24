@@ -1,0 +1,12 @@
+# Lines that leave the coord range are clipped where they cross the frame
+coord x 0, 10 y 0, 10
+draw solid
+for i = 0 to 14 do {
+  next at i, 2 * i - 4
+}
+draw arc dashed
+for i = 0 to 10 do {
+  next arc at i, 14 - (i - 5) * (i - 5) / 2
+}
+line from -5, 3 to 15, 3
+arrow from 9, -2 to 9, 12

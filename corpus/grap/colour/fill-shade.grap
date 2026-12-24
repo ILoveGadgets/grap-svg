@@ -1,0 +1,8 @@
+# Numeric fills as pic shades them: 0 is white, 1 is black.
+frame ht 2 wid 3
+coord x 0, 6 y 0, 2
+circle at 1, 1 radius 0.2 fill 0
+circle at 2, 1 radius 0.2 fill 0.25
+circle at 3, 1 radius 0.2 fill 0.5
+circle at 4, 1 radius 0.2 fill 0.75
+circle at 5, 1 radius 0.2 fill 1

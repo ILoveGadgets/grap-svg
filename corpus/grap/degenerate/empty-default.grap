@@ -1,0 +1,2 @@
+# An empty default data file read by an unnamed copy thru.
+copy thru { next at $1, $2 }

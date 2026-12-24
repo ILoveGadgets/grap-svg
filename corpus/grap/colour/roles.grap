@@ -1,0 +1,25 @@
+# Every role word, unquoted, on lines and on their markers (and colour for color); a page's theme restyles each.
+frame ht 2 wid 3 color fg
+coord x 0, 9 y 0, 11
+draw a solid color series1 "a" color series1
+draw b solid color series2 "b" color series2
+draw c solid color series3 "c" color series3
+draw d solid color series4 "d" color series4
+draw e dashed colour series5 "e" colour series5
+draw f dashed color series6 "f" color series6
+draw g dashed color series7 "g" color series7
+draw h dashed color series8 "h" color series8
+for i from 0 to 9 do {
+  next a at i, 1 + i / 9
+  next b at i, 2 + i / 9
+  next c at i, 3 + i / 9
+  next d at i, 4 + i / 9
+  next e at i, 5 + i / 9
+  next f at i, 6 + i / 9
+  next g at i, 7 + i / 9
+  next h at i, 8 + i / 9
+}
+line from 0, 9.8 to 9, 9.8 color muted
+line from 0, 0.6 to 9, 0.6 dotted color grid
+"muted" color muted at 4.5, 10.4
+"fg" color fg at 4.5, 0.15

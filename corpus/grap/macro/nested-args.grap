@@ -1,0 +1,7 @@
+# A macro that defines another macro, with its argument built into the body
+define mk { define sq { next at $1, $1 * $1 } }
+draw solid
+next at 1, 1
+mk(3)
+sq
+next at 5, 25

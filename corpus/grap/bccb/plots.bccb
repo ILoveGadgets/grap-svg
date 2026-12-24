@@ -1,0 +1,85 @@
+{:document :title "Plots with their data":}
+{:section :level 1 :title "A plot with data in its source":}
+
+{; All numbers here are invented for the grap corpus. ;}
+This picture carries its data inside the program, so it needs no table.
+
+{:pic :lang grap :ident fig-inline :caption "Four points joined by a line" :alt "A line through four points, rising and then falling."
+frame ht 1.5 wid 2.5
+label bot "Step"
+label left "Level"
+draw solid
+next at 1, 2
+next at 2, 5
+next at 3, 4
+next at 4, 1
+:}
+
+{:section :level 1 :title "Plots from tables":}
+
+The third reading is marked as suspect.
+
+{:table :ident tab-readings :columns 2 :caption "Readings, one suspect"
+[head]
+step,value
+[body]
+1,2.5
+2,3.1
+3,{:em 7.9:}
+4,3.8
+5,4.4
+:}
+
+{:pic :lang grap :data tab-readings :ident fig-readings :caption "The readings" :alt "A line through five readings, with a spike at the third."
+frame ht 1.5 wid 2.5
+label bot "Step"
+label left "Value"
+draw solid
+copy thru { next at $1, $2 }
+:}
+
+{; The table below is the output of tools/grap/gen_data.py, function cloud30, seed 20261110,
+   written as comma-separated rows. ;}
+{:table :ident tab-cloud :columns 2 :caption "Thirty generated points"
+[head]
+x,y
+[body]
+7.78928,3.66285
+6.89018,3.95522
+3.55258,6.67132
+3.41925,5.91888
+6.06838,4.12103
+8.48572,3.6865
+8.7157,3.0314
+1.55831,7.81155
+2.20257,6.92185
+4.55717,4.90913
+2.5088,6.50391
+8.9926,2.89067
+9.00226,1.96958
+0.975483,9.09794
+3.08813,7.68503
+5.7915,4.95272
+0.0685334,9.47429
+1.09381,8.73751
+8.15321,2.91389
+2.3817,7.74978
+6.10278,4.82553
+6.03294,5.26313
+7.52074,3.31711
+4.11548,5.76175
+0.742678,7.49984
+9.66529,2.19922
+1.68653,6.8729
+9.26654,3.01845
+9.41156,1.87639
+5.69755,5.00088
+:}
+
+{:pic :lang grap :data tab-cloud :ident fig-cloud :caption "Thirty generated points" :alt "A scatter of thirty points falling from the upper left to the lower right."
+frame ht 2 wid 3
+label bot "x"
+label left "y"
+draw dot
+copy thru { next at $1, $2 }
+:}

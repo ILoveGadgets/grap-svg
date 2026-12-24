@@ -1,0 +1,3 @@
+# The same with copy thru.
+coord log y
+copy "log-zero.d" thru { next at $1, $2 }

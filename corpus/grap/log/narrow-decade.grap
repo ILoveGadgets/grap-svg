@@ -1,0 +1,8 @@
+# A log axis spanning less than a decade falls back to 1, 2, 5 ticks
+coord log y
+draw solid
+1 1.5
+2 2.2
+3 3.1
+4 4.4
+5 6.5

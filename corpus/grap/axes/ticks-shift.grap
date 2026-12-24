@@ -1,0 +1,7 @@
+# Tick labels shifted down 0.1 in and left 0.1 in
+coord x 0, 10 y 0, 10
+draw solid
+next at 0, 0
+next at 10, 10
+ticks bot out down 0.1 at 0, 5, 10
+ticks left out left 0.1 at 0, 5, 10

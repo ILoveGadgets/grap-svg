@@ -1,0 +1,7 @@
+# Points with no draw statement get the default filled bullet marker
+1 2
+2 3.5
+3 3
+4 5
+5 4.2
+6 6.1
